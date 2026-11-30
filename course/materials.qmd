@@ -69,6 +69,13 @@ pagetitle: "代码与数据｜下载与复现"
 - [下载全部代码与数据（ZIP）](https://github.com/zhang-chenglei/Econometrics-course-materials/archive/refs/heads/main.zip)，解压后进入 `lectures/lecture07_instrumental_variables/`
 - [下载本讲课件](../materials/slides/lecture07-instrumental-variables-part1.pdf)
 
+### 第13讲：数据与变量 {#lecture13}
+
+围绕“国家新一代人工智能创新发展试验区与企业创新”实证项目的数据审计与变量构造环节，包含学生使用指南、AI 任务卡（门禁版，课堂案例实操）、接入实证研究工作台的 02 号数据审计任务卡（用于切换至个人选题数据）、经随机抽样与匿名化处理的教学原始数据，以及完整试跑脚本、审计表、图表与过程记录范例。
+
+- [第13讲讲义](ch09.qmd) · [下载本讲PDF课件](../materials/slides/lecture13-data-and-variables.pdf)
+- [下载第13讲配套资料包（ZIP，约60 MB）](../materials/data/lecture13-data-and-variables-materials.zip)
+
 ### 半合成教学样本
 
 这套数据用于第11—15章贯穿案例的完整实证项目训练。企业编号已经匿名化，结果变量按照公开的数据生成过程构造，并植入已知效应。它适合检验代码、学习DID、制作表图和练习论文写作，但不能用于评价现实政策效果。
