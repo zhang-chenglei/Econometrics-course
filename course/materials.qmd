@@ -42,6 +42,13 @@ pagetitle: "代码与数据｜下载与复现"
 - [第13讲讲义](ch09.qmd) · [下载本讲PDF课件](../materials/slides/lecture13-data-and-variables.pdf)
 - [下载第13讲配套资料包（ZIP，约60 MB）](../materials/data/lecture13-data-and-variables-materials.zip)
 
+### 第14讲：实证模型与方法 {#lecture14}
+
+围绕“国家新一代人工智能创新发展试验区与企业创新”实证项目的模型设定与全流程实证分析环节，包含学生使用指南、AI 任务卡（门禁版，支持 Python/Stata 全流程自动生成分析计划、代码、图表与规范学术报告，并附自主探索方向）、接入实证研究工作台的 03 号研究设计与实证分析任务卡（用于切换至个人选题数据），以及 149 列全变量教学分析面板（50,086 条样本）与变量字典。
+
+- [第14讲讲义](ch10.qmd) · [下载本讲PDF课件](../materials/slides/lecture14-empirical-models-and-methods.pdf)
+- [下载第14讲配套资料包（ZIP，约19 MB）](../materials/data/lecture14-empirical-models-and-methods-materials.zip)
+
 ## 建议的使用顺序
 
 1. 先阅读对应讲次的网页讲义或课件，明确本讲案例要回答的问题。
