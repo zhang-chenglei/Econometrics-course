@@ -49,6 +49,13 @@ pagetitle: "代码与数据｜下载与复现"
 - [第14讲讲义](ch10.qmd) · [下载本讲PDF课件](../materials/slides/lecture14-empirical-models-and-methods.pdf)
 - [下载第14讲配套资料包（ZIP，约19 MB）](../materials/data/lecture14-empirical-models-and-methods-materials.zip)
 
+### 第15讲：实证论文写作与结果呈现 {#lecture15}
+
+承接第14讲“国家新一代人工智能创新发展试验区与企业创新”已冻结的全套实证结果，面向从 0 到 1 完整撰写并精排一篇发表级中文实证论文。实操包采用极简 5 项扁平结构，包含：五步逆向门禁 AI 任务卡（`01_任务卡.md`）、30 篇已核验中英文核心文献白名单、按序号编排的全部 11 张正文实证结果表、6 幅编号高清结果图，以及 1 篇《世界经济》顶刊参考范文。
+
+- [第15讲讲义](part3_guide.qmd) · [下载本讲PDF课件](../materials/slides/lecture15-results-presentation.pdf)
+- [下载第15讲论文写作实操包（ZIP，约2 MB）](../materials/data/lecture15-paper-writing-materials.zip)
+
 ## 建议的使用顺序
 
 1. 先阅读对应讲次的网页讲义或课件，明确本讲案例要回答的问题。
